@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Rock Paper Scissors 🎮</h1>
+        <p class="subtitle">Choose your weapon!</p>
+        
+        <div class="round-info">
+            <span>Round: <span id="round">1</span></span>
+        </div>
+
+        <div class="choices">
+            <div class="choice" id="rock">
+                <img src="rock.jpg">
+                <span class="choice-label">✊ Rock</span>
+            </div>
+            <div class="choice" id="paper">
+                <img src="paper.jpg">
+                <span class="choice-label">✋ Paper</span>
+            </div>
+            <div class="choice" id="scissor">
+                <img src="scissor.jpg">
+                <span class="choice-label">✌️ Scissors</span>
+            </div>
+        </div>
+
+        <div class="battle-area">
+            <div class="player-choice">
+                <p>You chose:</p>
+                <span id="userChoice">❓</span>
+            </div>
+            <div class="vs">⚔️</div>
+            <div class="computer-choice">
+                <p>Computer chose:</p>
+                <span id="computerChoice">❓</span>
+            </div>
+        </div>
+
+        <div class="score-board">
+            <div class="score user-score">
+                <p id="user">0</p>
+                <p id="userName">User</p>
+            </div>
+            <div class="score-divider">VS</div>
+            <div class="score computer-score">
+                <p id="computer">0</p>
+                <p>Computer</p>
+            </div>
+        </div>
+
+        <div class="msg-container">
+            <p id="msg">Make your Move! 🎯</p>
+        </div>
+
+        <button id="resetBtn" class="reset-btn">
+            <i class="fas fa-redo"></i> Play Again
+        </button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
